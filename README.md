@@ -1,6 +1,6 @@
 # tanvi's os
 
-A personal website designed to look like a tiny operating system. Instead of scrolling a page, users open "apps" from a bar at the bottom of the screen. Each app opens in a draggable window.
+A personal website designed as a browser-based mini operating system with draggable windows, built-in apps and customizable settings.
 
 Inspired by Hack Club's [Create Your Personal Web-based Operating System](https://jams.hackclub.com/batch/webOS) jam.
 
