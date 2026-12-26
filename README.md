@@ -12,7 +12,7 @@ Inspired by Hack Club's [Create Your Personal Web-based Operating System](https:
 
 ### Features
 
-- Window sytem: click on an icon in the bottom bar to open its window, and click it again to close it. Only one window is open at a time.
+- Window system: click on an icon in the bottom bar to open its window, and click it again to close it. Only one window is open at a time.
 - Draggable windows: drag any window by its checkered title bar. The pink circle closes a window.
 - Live top bar: a running clock, and a quote that changes to a random one when you click it.
 - Graduation countdown in the about window, calculated from today's date.
@@ -51,26 +51,26 @@ No changes to `script.js` are needed.
 ### Known limitations + ideas for later
 
 - Settings reset when the page is refreshed. Saving them with `localStorage` would fix that.
-- Windows can only dragged with a mouse, not by touch.
+- Windows can only be dragged with a mouse, not by touch.
 - The layout is built mainly for desktop screens, and only the bottom bar icon size is adjusted for small screens.
 - The quote changes only on click. It could also change on a timer.
 
 ### Inspiration
 
-The idea and the starting layout for this project come from the first few parts of Hack Club's [Create Your Personal Web-based Operating System](https://jams.hackclub.com/batch/webOS) jam, created by SerenityUX. Over time I changed and added a lot of modifications which aren't mentioned in the jam.
+The idea and the starting layout for this project come from the first few parts of Hack Club's [Create Your Personal Web-based Operating System](https://jams.hackclub.com/batch/webOS) jam, created by SerenityUX. Over time I made many changes and additions that aren't part of the jam.
 
 ### How I used AI
 
 I built this project myself and used AI (Claude) as a helper when I got stuck. When I didn't know how to build a feature, I explained what I wanted and asked for hints or fill-in-the-blank outlines, then wrote and tested the code myself. I didn't use it for every feature, and I also looked things up on Google.
 
 Features I got help with:
-- After partially following the jam, my code got messy. I took help to organize the windows in .html and clean up their .css and .js, so if I ever need to make a new window, it's a very simple template.
-- I didn't know how to create the checkered pattern for my top bar, so I took help there.
+- After partially following the jam, my code got messy. I got help organizing the windows in .html and clean up their .css and .js, so if I ever need to make a new window, it's a very simple template.
+- I didn't know how to create the checkered pattern for my top bar, so I got help there.
 - To set up the graduation counter because I didn't know how to use the dates and numbers to create the countdown.
-- The photo strip in the photos window. I mostly made the base strip, but took help in making them tilt, hover, and rotate.
+- The photo strip in the photos window. I mostly made the base strip, but got help making them tilt, hover, and rotate.
 - To link the buttons in the settings with .js functions which would actually temporarily change the style of the os.
 
-The code comments and the first draft of this README were written with AI, and I reviewed and edited them heavily.
+The code comments and the first draft of this README were written with AI, and I reviewed and edited them.
 
 ### Credits
 
